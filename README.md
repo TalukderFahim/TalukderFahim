@@ -11,7 +11,7 @@ All projects with their full reports: **https://talukderfahim.github.io/**
 | 1-Bit Binary Comparator IC (180 nm CMOS) | 16 transistors, 184.5 ps worst-case delay and 3.65 µW average power in LTspice |
 | DC Gear Motor Position Control Using PID | 75.3° phase margin and 2.2% overshoot, validated in MATLAB/Simulink and Python |
 | ECG Noise Removal & Pulse Rate Estimation | Butterworth and wavelet filtering, 75.95 BPM from 65,536 samples |
-| Speech Enhancement via Spectral Subtraction | FIR bandpass, spectral subtraction and IIR smoothing in Python |
+| Speech Enhancement via Spectral Subtraction | FIR bandpass, spectral subtraction and IIR smoothing in Python ([code](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/speech-enhancement)) |
 | End-to-End BPSK System Simulation | Simulated bit error rate compared with the theoretical curve ([code](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/bpsk-ber-simulation)) |
 | IEEE 5-Bus Load Flow Analysis | Bus voltages, line losses and reactive power flow in PowerWorld |
 
