@@ -1,10 +1,8 @@
-# Md. Nazmul Hossan Talukder Fahim
+# Shaping Signals, Powering Systems, Building Solutions
 
-Electrical and Electronic Engineering undergraduate at International Islamic University Chittagong (IIUC). Based in Chattogram, Bangladesh.
+I treat every project like a signal chain: the math goes in, simulation checks it, and something useful comes out.
 
-**Shaping Signals, Powering Systems, Building Solutions**
-
-Portfolio with all projects and reports: **https://talukderfahim.github.io/**
+All projects with their full reports: **https://talukderfahim.github.io/**
 
 ## Selected projects
 
