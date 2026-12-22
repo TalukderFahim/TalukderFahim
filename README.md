@@ -14,6 +14,7 @@ All projects with their full reports: **https://talukderfahim.github.io/**
 | Speech Enhancement via Spectral Subtraction | FIR bandpass, spectral subtraction and IIR smoothing in Python ([code](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/speech-enhancement)) |
 | End-to-End BPSK System Simulation | Simulated bit error rate compared with the theoretical curve ([code](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/bpsk-ber-simulation)) |
 | IEEE 5-Bus Load Flow Analysis | Bus voltages, line losses and reactive power flow in PowerWorld ([code](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/ieee-5-bus-load-flow)) |
+| Hybrid Analog Circuit & Resonance Analysis | Operating point, transient and frequency response of an RLC circuit with a diode ([circuit](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/rlc-resonance)) |
 
 ## Tools
 
