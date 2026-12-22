@@ -4,7 +4,7 @@ I treat every project like a signal chain: the math goes in, simulation checks i
 
 All projects with their full reports: **https://talukderfahim.github.io/**
 
-## Selected projects
+## Projects
 
 | Project | In short |
 |---|---|
