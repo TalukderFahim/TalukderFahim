@@ -17,6 +17,7 @@ All projects with their full reports: **https://talukderfahim.github.io/**
 | Hybrid Analog Circuit & Resonance Analysis | Operating point, transient and frequency response of an RLC circuit with a diode ([circuit](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/rlc-resonance)) |
 | Automatic Fire Extinguisher System | An infrared receiver sees the flame and a BC547 transistor starts a water pump, built as a prototype ([circuit](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/fire-extinguisher)) |
 | LED Chaser Circuit (555 Timer + 4017 IC) | A 555 timer as clock and a decade counter light ten LEDs in turn, built on a breadboard ([circuit](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/led-chaser)) |
+| 6-Story Building AutoCAD Design & Cost Budget | Floor plan with four bedrooms, electrical wiring and a cost budget for six floors ([drawing](https://github.com/TalukderFahim/TalukderFahim.github.io/tree/main/building-design)) |
 
 ## Tools
 
